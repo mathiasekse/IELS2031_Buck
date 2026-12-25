@@ -1,8 +1,8 @@
 # Buck Converter – 5 V to 1 V
 
-A synchronous buck converter designed in KiCad as part of **IELS2031 – Elektronikkonstruksjon** at NTNU. The project was carried out by a two-person team.
+A synchronous buck converter designed in KiCad as part of **IELS2031 – Elektronikkonstruksjon** at NTNU. The project was carried out by a two-person team. **Revision 1 was designed by Temmam Altaie, while Revision 2 was designed by Mathias Espelund Ekse.**
 
-The converter steps a 5 V input down to a regulated 1 V output. The design is based on the LTC3807 controller and an external MOSFET switching stage. The PCB went through multiple revisions; testing revealed a connection issue in the switching stage, which was corrected in revision 2.
+The converter steps a 5 V input down to a regulated 1 V output. The design is based on the LTC3807 controller and an external MOSFET switching stage. Testing of the earlier design revealed a connection issue in the switching stage, which was addressed in Mathias's Revision 2.
 
 ## Results
 
@@ -58,7 +58,9 @@ Open the `.kicad_pro` file in KiCad to explore the project. Project-specific lib
 - **LTC3807** – synchronous buck controller
 - PCB layout, component placement, routing and hardware debugging
 
-## Contributors
+## Design contributions
 
-- Mathias Espelund Ekse
-- Temmam Altaie
+- **Revision 1 – Temmam Altaie:** Original buck converter design.
+- **Revision 2 – Mathias Espelund Ekse:** Subsequent PCB revision, addressing the switching-stage connection issue identified during testing.
+
+Both contributors were part of the two-person course project.
